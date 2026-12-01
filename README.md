@@ -1,4 +1,38 @@
-## Hi there 👋
+## # Hi, I'm Adri! 👋
+
+### Junior Web Developer | Frontend Development
+
+Welcome to my GitHub profile!
+
+I'm passionate about web development and enjoy learning how to create modern, responsive and user-friendly websites.
+
+I'm currently building practical projects to improve my programming skills and develop my technical knowledge.
+
+## 💻 Technologies & Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+
+## 🎯 My Current Goals
+
+- Build practical web development projects.
+- Improve my JavaScript skills.
+- Learn modern frontend technologies.
+- Develop clean and maintainable code.
+- Find an internship opportunity in web development.
+
+## 🚀 Featured Projects
+
+Coming soon! I'm currently working on my first web development projects.
+
+## 📫 Connect with Me
+
+- GitHub: [@adripadillaweb](https://github.com/adripadillaweb)
+- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- Portfolio: Coming soon!
 
 <!--
 **adripadillaweb/adripadillaweb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
